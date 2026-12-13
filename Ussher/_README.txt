@@ -4,8 +4,11 @@ Instead Claude was used to create the PDF files from the XML at https://github.c
 
 Claude's PDF have alternating gutter margins for the print on demand book format.
 
-The online format is manually created from the Lulu PDF by adding the cover image and
-cropping out the gutter margin by 0.74" for odd pages on the left and even pages on the right
+The online format is manually created from the Lulu PDF by adding the cover image
+and cropping out the gutter margin 
+
+Odd pages (1, 3, 5…): crop 0.65″ from the left.
+Even pages (2, 4, 6…): crop 0.65″ from the right.
 
 KDP/LULU Product Description
 
